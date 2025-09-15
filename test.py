@@ -22,6 +22,18 @@ if __name__ == "__main__":
             output_path=Path(f"test-output/{job_name}"),
             workdir=Path(f"test-workdir/{job_name}"),
         ).process()
+        # mdl = DragonSubmission(
+        #     input_path=Path(f"test-input/{job_name}"),
+        #     output_path=Path(f"test-output/{job_name}"),
+        #     workdir=Path(f"test-workdir/{job_name}"),
+        # )
+        # mdl.setup()
+        # mdl.train()
+        # predictions = mdl.predict(df=mdl.df_test)
+        # mdl.save(predictions)
+        # mdl.verify_predictions()
+        
+
 
     # evaluate the predictions
     DragonEval(
